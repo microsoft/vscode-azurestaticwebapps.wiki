@@ -40,6 +40,10 @@ The next step will be to select a build preset. Learn more [here](https://docs.m
 ### App Location
 The app location is where the project app code lives.  For example, if the `src` folder exists in the `app` folder, then the value `app` should be entered.
 
+
+### Api Location
+The location of your Azure Functions code. For example, 'api' represents a folder called 'api'.
+
 ### Output Location
 The output location is where the project build artifact will be built relative to the app location.  For example, `build` is a common folder where the build artifact is created.  If the user entered `app` as the app location, then if `build` is entered here, the location of the output should be `app/build`.
 
