@@ -1,7 +1,8 @@
-Welcome to the vscode-azurestaticwebapps wiki!
+> Welcome to the vscode-azurestaticwebapps wiki!
 
 ## Pages
 
+* [Azure Static Web Apps CLI](https://github.com/microsoft/vscode-azurestaticwebapps/wiki/Azure-Static-Web-Apps-CLI)
 * [Creating a Static Web App](https://github.com/microsoft/vscode-azurestaticwebapps/wiki/Creating-a-Static-Web-App)
 
 ## Resources
