@@ -1,4 +1,3 @@
-# Creating a Static Web App
 Azure Static Web Apps automatically builds and deploys full stack web apps from a code repository.  In our extension, we currently only support GitHub repos which uses GitHub Actions.
 
 ### Prerequisites 
