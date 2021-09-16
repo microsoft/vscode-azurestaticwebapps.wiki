@@ -1,4 +1,4 @@
-> Welcome to the vscode-azurestaticwebapps wiki!
+Welcome to the vscode-azurestaticwebapps wiki!
 
 ## Pages
 
