@@ -9,6 +9,7 @@ Welcome to the vscode-azurestaticwebapps wiki!
 * [VS Code Quickstart: Building your first static site with Azure Static Web Apps](https://docs.microsoft.com/en-us/azure/static-web-apps/getting-started?tabs=vanilla-javascript)
 * [Documentation](https://docs.microsoft.com/en-us/azure/static-web-apps/)
 * [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli)
+* [Azure Static Web Apps GitHub repository](https://github.com/Azure/static-web-apps)
 * [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/static/)
 
 ## Help & Feedback
