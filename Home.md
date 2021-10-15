@@ -12,6 +12,7 @@ Welcome to the vscode-azurestaticwebapps wiki!
 * [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli)
 * [Azure Static Web Apps GitHub repository](https://github.com/Azure/static-web-apps)
 * [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/static/)
+* [Test a staticwebapp.config.json file](https://swa-playground.wassim.dev/)
 
 ## Help & Feedback
 * [Report an issue](https://github.com/microsoft/vscode-azurestaticwebapps/issues/new)
