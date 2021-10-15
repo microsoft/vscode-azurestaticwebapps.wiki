@@ -12,6 +12,16 @@ Install by running `npm install -g @azure/static-web-apps-cli`
 
 Install by running `npm i -g azure-functions-core-tools@3 --unsafe-perm true`
 
+## Setting it up
+
+In order to debug a static web app using the 
+
+* swa-cli.config.json
+* launch.json
+* tasks.json
+
+## Help and Gotchas
+
 * Make sure both your `context` and `apiLocation` properties in your SWA CLI configuration are URLs to your frontend app development server, and if you have an API, the `apiLocation` property should be the URL where your Functions app is served which by default is `http://localhost:7071`.
 
 ```json
@@ -25,11 +35,3 @@ Install by running `npm i -g azure-functions-core-tools@3 --unsafe-perm true`
   }
 }
 ```
-
-## Setting it up
-
-In order to debug a static web app using the 
-
-* swa-cli.config.json
-* launch.json
-* tasks.json
