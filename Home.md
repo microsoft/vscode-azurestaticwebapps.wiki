@@ -1,4 +1,4 @@
-Welcome to the vscode-azurestaticwebapps wiki!
+Welcome to the vscode-azurestaticwebapps wiki! For bugs or questions, please [create an issue](https://github.com/microsoft/vscode-azurestaticwebapps/issues/new).
 
 ## Pages
 
