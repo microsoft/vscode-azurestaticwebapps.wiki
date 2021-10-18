@@ -42,3 +42,5 @@ Make sure both your `context` and `apiLocation` properties in your SWA CLI confi
   }
 }
 ```
+
+## Convert existing Azure Static Web Apps CLI command to use swa-cli.config.json
