@@ -14,11 +14,11 @@ Install by running `npm i -g azure-functions-core-tools@3 --unsafe-perm true`
 
 ## Setting it up
 
-In order to debug a static web app using the 
+In order to debug a static web app with the awesome debugging features VS Code provides, you'll need to create and configure the following files.
 
-* swa-cli.config.json
-* launch.json
-* tasks.json
+* swa-cli.config.json - Contains configurations for running the Azure Static Web Apps CLI 
+* .vscode/launch.json - Contains the debug configurations
+* .vscode/tasks.json - Contains the tasks to start your Functions app and the Azure Static Web Apps CLI
 
 ## Help and Gotchas
 
