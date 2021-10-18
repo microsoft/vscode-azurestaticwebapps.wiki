@@ -22,7 +22,14 @@ In order to debug a static web app with the awesome debugging features VS Code p
 
 ## Help and Gotchas
 
-* Make sure both your `context` and `apiLocation` properties in your SWA CLI configuration are URLs to your frontend app development server, and if you have an API, the `apiLocation` property should be the URL where your Functions app is served which by default is `http://localhost:7071`.
+
+### Navigate to localhost:4280, instead of your dev server location
+
+Make sure you're browsing the app that is being served by the Azure Static Web Apps CLI, and not the app served by your dev server. For example, running `ng serve` to launch an Angular app will point to `http://localhost:4200` by default. However, the Azure Static Web Apps CLI serves on `http://localhost:4280` by default. This is important because the CLI will run `ng serve` and often times a browser is automatically opened to `http://localhost:4200`.
+
+### 'context' and 'apiLocation' properties should be URLs not file paths
+
+Make sure both your `context` and `apiLocation` properties in your SWA CLI configuration are URLs to your frontend app development server, and if you have an API, the `apiLocation` property should be the URL where your Functions app is served which by default is `http://localhost:7071`.
 
 ```json
 {
