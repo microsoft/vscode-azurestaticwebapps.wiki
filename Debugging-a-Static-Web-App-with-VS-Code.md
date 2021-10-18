@@ -4,9 +4,9 @@ This page will cover how to setup locally debugging a Static Web App using Visua
 
 ## Prerequisites 
 
-1. Azure Static Web Apps CLI - [GitHub](https://github.com/Azure/static-web-apps-cli)
+1. Azure Static Web Apps CLI 0.8.0 or greater - [GitHub](https://github.com/Azure/static-web-apps-cli)
 
-Install by running `npm install -g @azure/static-web-apps-cli`
+Install by running `npm install -g @azure/static-web-apps-cli@latest`
 
 2. Azure Functions Core Tools (required to debug a Static Web App with an API locally) - [GitHub](https://github.com/Azure/azure-functions-core-tools)
 
