@@ -1,4 +1,4 @@
-🚧 Under construction 🚧
+🚧  Under construction 🚧
 
 This page will cover how to setup locally debugging a Static Web App using Visual Studio Code and the Azure Static Web Apps CLI. This enables setting and hitting breakpoints in both your static web app and your Functions API.
 
