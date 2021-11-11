@@ -4,29 +4,25 @@ This page will cover how to setup locally debugging a Static Web App using Visua
 
 ## Prerequisites 
 
-1. Azure Static Web Apps extension for VS Code - [View on Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps)
+1. **Azure Static Web Apps extension for VS Code** - [View on Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps)
 
-Visit the [extension page](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps) and click "Install".
-
-2. Azure Static Web Apps CLI 0.8.0 or greater - [View on GitHub](https://github.com/Azure/static-web-apps-cli)
+2. **Azure Static Web Apps CLI** 0.8.0 or greater - [View on GitHub](https://github.com/Azure/static-web-apps-cli)
 
 ```
 npm install -g @azure/static-web-apps-cli@latest
 ```
 
-3. Azure Functions Core Tools (required to debug a Static Web App with an API locally) - [View on GitHub](https://github.com/Azure/azure-functions-core-tools)
-
-Install with `npm i -g azure-functions-core-tools@3 --unsafe-perm true` or by running the `Azure Functions: Install or Update Azure Functions Core Tools` command in VS Code.
+3. **Azure Functions Core Tools** (required to debug a Static Web App with an API locally) - [View on GitHub](https://github.com/Azure/azure-functions-core-tools)
 
 ```
 npm i -g azure-functions-core-tools@3 --unsafe-perm true
 ```
 
-## Help and Gotchas
+## Debug
 
-### Navigate to localhost:4280, instead of your dev server location
+![Debugging a static web app](https://github.com/microsoft/vscode-azurestaticwebapps/blob/3ca9e429af992758b88cdc5340da71280f8570e9/resources/changelog/debugging.gif)
 
-Make sure you're browsing the app that is being served by the Azure Static Web Apps CLI, and not the app served by your dev server. For example, running `ng serve` to launch an Angular app will point to `http://localhost:4200` by default. However, the Azure Static Web Apps CLI serves on `http://localhost:4280` by default. This is important because the CLI will run `ng serve` and often times a browser is automatically opened to `http://localhost:4200`.
+## Troubleshooting
 
 ### 'context' and 'apiLocation' properties should be URLs not file paths
 
