@@ -4,25 +4,23 @@ This page will cover how to setup locally debugging a Static Web App using Visua
 
 ## Prerequisites 
 
-1. Install the Azure Static Web Apps extension - [View on Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps)
+1. Azure Static Web Apps extension for VS Code - [View on Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps)
 
 Visit the [extension page](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps) and click "Install".
 
 2. Azure Static Web Apps CLI 0.8.0 or greater - [View on GitHub](https://github.com/Azure/static-web-apps-cli)
 
-Install with `npm install -g @azure/static-web-apps-cli@latest` or by running the `Azure Static Web Apps: Install or Update Azure Static Web Apps CLI` command in VS Code.
+```
+npm install -g @azure/static-web-apps-cli@latest
+```
 
 3. Azure Functions Core Tools (required to debug a Static Web App with an API locally) - [View on GitHub](https://github.com/Azure/azure-functions-core-tools)
 
 Install with `npm i -g azure-functions-core-tools@3 --unsafe-perm true` or by running the `Azure Functions: Install or Update Azure Functions Core Tools` command in VS Code.
 
-## Setting it up
-
-In order to debug a static web app with the awesome debugging features VS Code provides, you'll need to create and configure the following files.
-
-* swa-cli.config.json - Contains configurations for running the Azure Static Web Apps CLI 
-* .vscode/launch.json - Contains the debug configurations
-* .vscode/tasks.json - Contains the tasks to start your Functions app and the Azure Static Web Apps CLI
+```
+npm i -g azure-functions-core-tools@3 --unsafe-perm true
+```
 
 ## Help and Gotchas
 
