@@ -53,7 +53,7 @@ Here is an example `swa-cli.config.json` file for debugging a React app:
 
 Once you create a `swa-cli.config.json` file in the root of your directory and add a configuration, it will show up in the list of apps to pick from when you select the "Azure Static Web Apps..." option in the "Run and Debug" view.
 
-![](https://user-images.githubusercontent.com/12476526/141512618-e607bc4b-c516-4e01-8fc5-fa993eb4b727.png)
+![Debug configs from SWA CLI config](https://user-images.githubusercontent.com/12476526/141512618-e607bc4b-c516-4e01-8fc5-fa993eb4b727.png)
 
 ### 'context' and 'apiLocation' properties should be URLs not file paths
 
@@ -73,12 +73,13 @@ Make sure both your `context` and `apiLocation` properties in your SWA CLI confi
 
 ### Still having issues?
 
-If you're unable to get debugging to work, please file an issue with the following information:
+😢  If you're unable to get debugging to work, please file an issue with the following information:
 * Frontend framework (React, Angular, Next.JS, etc.)
 * Do you have a Functions API?
 * What is your apps' file structure? Where does your frontend code live? Where does your API live?
 * Version information for: Functions Core Tools, Static Web Apps CLI, and Node.JS
+* Did you try using a `swa-cli.config.json` file? If yes, please provide it.
 
 [Submit an issue](https://github.com/microsoft/vscode-azurestaticwebapps/issues/new?title=Unable%20to%20debug%20%3CFRAMEWORK%20NAME%3E%20app)
 
-Providing as much of this information as you can will help us diagnose and solve your issue as fast as possible.
+Providing as much of this information as you can will help us diagnose and solve your issue as fast as possible 🥳
