@@ -70,3 +70,15 @@ Make sure both your `context` and `apiLocation` properties in your SWA CLI confi
   }
 }
 ```
+
+### Still having issues?
+
+If you're unable to get debugging to work, please file an issue with the following information:
+* Frontend framework (React, Angular, Next.JS, etc.)
+* Do you have a Functions API?
+* What is your apps' file structure? Where does your frontend code live? Where does your API live?
+* Version information for: Functions Core Tools, Static Web Apps CLI, and Node.JS
+
+[Submit an issue](https://github.com/microsoft/vscode-azurestaticwebapps/issues/new?title=Unable%20to%20debug%20%3CFRAMEWORK%20NAME%3E%20app)
+
+Providing as much of this information as you can will help us diagnose and solve your issue as fast as possible.
