@@ -24,6 +24,8 @@ npm i -g azure-functions-core-tools@3 --unsafe-perm true
 
 ## Troubleshooting
 
+If debugging doesn't work using the dynamic configuration, you can easily provide your own Azure Static Web Apps CLI configuration using a `swa-cli.config.json` file.
+
 ### 'context' and 'apiLocation' properties should be URLs not file paths
 
 Make sure both your `context` and `apiLocation` properties in your SWA CLI configuration are URLs to your frontend app development server, and if you have an API, the `apiLocation` property should be the URL where your Functions app is served which by default is `http://localhost:7071`.
