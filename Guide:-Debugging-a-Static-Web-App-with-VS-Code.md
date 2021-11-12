@@ -2,7 +2,7 @@ Note: The debugging features referenced in this wiki page are available starting
 
 This page covers how to setup locally debugging a Static Web App using Visual Studio Code and the Azure Static Web Apps CLI. This enables setting and hitting breakpoints in both your static web app and your Functions API.
 
-## Prerequisites 
+## Prerequisites 🛠️ 
 
 1. **Azure Static Web Apps extension for VS Code** - [View on Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps)
 
@@ -18,7 +18,7 @@ npm install -g @azure/static-web-apps-cli@latest
 npm i -g azure-functions-core-tools@3 --unsafe-perm true
 ```
 
-## Debug
+## Debug 🐞 
 
 ![Debugging a static web app](https://github.com/microsoft/vscode-azurestaticwebapps/blob/3ca9e429af992758b88cdc5340da71280f8570e9/resources/changelog/debugging.gif)
 
@@ -33,7 +33,12 @@ Once you have installed the required prerequisites, and have a static web app pr
 3. Select the app you want to debug.
 4. Click the green "Start debugging" button.
 
-## Troubleshooting
+### How does it work?
+
+We are using the [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli)
+
+
+## Troubleshooting 🔍 
 
 If debugging doesn't work using the dynamic configuration, you can easily provide your own Azure Static Web Apps CLI configuration using a [`swa-cli.config.json`](https://github.com/Azure/static-web-apps-cli#swa-cliconfigjson-file) file. 
 
