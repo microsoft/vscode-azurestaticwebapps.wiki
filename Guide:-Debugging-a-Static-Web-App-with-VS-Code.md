@@ -2,7 +2,7 @@ Note: The debugging features referenced in this wiki page are available starting
 
 This page covers how to setup locally debugging a Static Web App using Visual Studio Code and the Azure Static Web Apps CLI. This enables setting and hitting breakpoints in both your static web app and your Functions API.
 
-If you're just getting started with Azure Static Web Apps, we highly recommend you read [What is Azure Static Web Apps](https://docs.microsoft.com/en-us/azure/static-web-apps/overview) page from the Static Web Apps documentation. It gives a great overview of what you can do with Azure Static Web Apps and how they work.
+If you're just getting started with Azure Static Web Apps, we highly recommend you read the [What is Azure Static Web Apps](https://docs.microsoft.com/en-us/azure/static-web-apps/overview) page from the Static Web Apps documentation. It gives a great overview of what you can do with Azure Static Web Apps and how they work.
 
 ## Prerequisites 🛠️ 
 
