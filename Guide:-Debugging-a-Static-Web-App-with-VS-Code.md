@@ -22,6 +22,13 @@ npm i -g azure-functions-core-tools@3 --unsafe-perm true
 
 ![Debugging a static web app](https://github.com/microsoft/vscode-azurestaticwebapps/blob/3ca9e429af992758b88cdc5340da71280f8570e9/resources/changelog/debugging.gif)
 
+Steps: 
+
+Once you have installed the required prerequisites, and have a static web app project open in VS Code, follow these steps to begin debugging.
+
+1. Go to the "Run and Debug" view.
+2. In the dropdown, select "Azure Static Web Apps...".
+
 ## Troubleshooting
 
 If debugging doesn't work using the dynamic configuration, you can easily provide your own Azure Static Web Apps CLI configuration using a `swa-cli.config.json` file.
