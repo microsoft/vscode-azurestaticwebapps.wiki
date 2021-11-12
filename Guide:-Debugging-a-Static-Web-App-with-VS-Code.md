@@ -37,7 +37,11 @@ Once you have installed the required prerequisites, and have a static web app pr
 
 ### How does it work?
 
-We are using the [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli) and 
+When you select the "Azure Static Web Apps..." debug item. The Azure Static Web Apps extension for VS Code looks for static web apps apps in your workspace. And then automatically figures out how to run the app you select using the [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli). If you have an Azure Functions local project in your workspace, we'll automatically start debugging that too.
+
+Once the Azure Static Web Apps CLI has started both your frontend, and your Functions backend (if preset), VS Code launches debugging both of them. Then you can utilize all of the amazing VS Code debugger features for both in your frontend, and Functions backend.
+
+As amazing as that sounds, sometimes we aren't able to figure out how to run your app. If that's the case, you can provide your own configuration to us, and then select those. Go to the Troubleshooting section below to learn more about this process. We are always looking to improve our automatic debugging feature, so don't hesitate to let us know if it didn't work 😄 
 
 ## Troubleshooting 🔍 
 
