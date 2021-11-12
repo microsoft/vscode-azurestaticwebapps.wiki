@@ -4,6 +4,7 @@ Welcome to the vscode-azurestaticwebapps wiki! For bugs or questions, please [cr
 
 * [Azure Static Web Apps CLI](https://github.com/microsoft/vscode-azurestaticwebapps/wiki/Azure-Static-Web-Apps-CLI)
 * [Creating a Static Web App](https://github.com/microsoft/vscode-azurestaticwebapps/wiki/Creating-a-Static-Web-App)
+* [Guide: Debugging a Static Web App with VS Code](https://github.com/microsoft/vscode-azurestaticwebapps/wiki/Guide:-Debugging-a-Static-Web-App-with-VS-Code)
 
 ## Resources
 * [Awesome Azure Static Web Apps](https://github.com/staticwebdev/awesome-azure-static-web-apps)
