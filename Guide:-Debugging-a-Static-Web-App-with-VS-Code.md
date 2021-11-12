@@ -6,13 +6,15 @@ This page covers how to setup locally debugging a Static Web App using Visual St
 
 1. **Azure Static Web Apps extension for VS Code** - [View on Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps)
 
-2. **Azure Static Web Apps CLI** 0.8.0 or greater - [View on GitHub](https://github.com/Azure/static-web-apps-cli)
+2. **Azure Functions extension for VS Code**  ( ✨ required to debug a Static Web App with an API locally) - [Install from Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions)
+
+3. **Azure Static Web Apps CLI** 0.8.0 or greater - [View on GitHub](https://github.com/Azure/static-web-apps-cli)
 
 ```
 npm install -g @azure/static-web-apps-cli@latest
 ```
 
-3. **Azure Functions Core Tools** (required to debug a Static Web App with an API locally) - [View on GitHub](https://github.com/Azure/azure-functions-core-tools)
+4. **Azure Functions Core Tools** ( ✨ required to debug a Static Web App with an API locally) - [View on GitHub](https://github.com/Azure/azure-functions-core-tools)
 
 ```
 npm i -g azure-functions-core-tools@3 --unsafe-perm true
@@ -35,8 +37,7 @@ Once you have installed the required prerequisites, and have a static web app pr
 
 ### How does it work?
 
-We are using the [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli)
-
+We are using the [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli) and 
 
 ## Troubleshooting 🔍 
 
