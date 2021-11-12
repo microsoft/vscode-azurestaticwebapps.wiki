@@ -53,6 +53,8 @@ Here is an example `swa-cli.config.json` file for debugging a React app:
 
 Once you create a `swa-cli.config.json` file in the root of your directory and add a configuration, it will show up in the list of apps to pick from when you select the "Azure Static Web Apps..." option in the "Run and Debug" view.
 
+![](https://user-images.githubusercontent.com/12476526/141512618-e607bc4b-c516-4e01-8fc5-fa993eb4b727.png)
+
 ### 'context' and 'apiLocation' properties should be URLs not file paths
 
 Make sure both your `context` and `apiLocation` properties in your SWA CLI configuration are URLs to your frontend app development server, and if you have an API, the `apiLocation` property should be the URL where your Functions app is served which by default is `http://localhost:7071`.
