@@ -56,9 +56,9 @@ Make sure you install dependencies using `npm install` inside the directory wher
 
 ### Using a swa-cli.config.json file
 
-If debugging doesn't work using the dynamic configuration, you can easily provide your own Azure Static Web Apps CLI configuration using a [`swa-cli.config.json`](https://github.com/Azure/static-web-apps-cli#swa-cliconfigjson-file) file. 
+If debugging doesn't work using the dynamic configuration, you can easily provide your own Azure Static Web Apps CLI configuration using a [`swa-cli.config.json`](https://github.com/Azure/static-web-apps-cli#swa-cliconfigjson-file) file.
 
-Here is an example `swa-cli.config.json` file for debugging a React app:
+Here is an example `swa-cli.config.json` file for debugging a React app with a Functions API:
 
 ```json
 {
@@ -75,6 +75,22 @@ Here is an example `swa-cli.config.json` file for debugging a React app:
 Once you create a `swa-cli.config.json` file in the root of your directory and add a configuration, it will show up in the list of apps to pick from when you select the "Azure Static Web Apps..." option in the "Run and Debug" view.
 
 ![Debug configs from SWA CLI config](https://user-images.githubusercontent.com/12476526/141512618-e607bc4b-c516-4e01-8fc5-fa993eb4b727.png)
+
+### Override the run option
+
+One common reason for needing a `swa-cli.config.json` file is to override the detected `run` option. For example, to run `npm run dev` instead of `npm start` to start your app, you would use the following:
+
+```json
+{
+  "configurations": {
+    "app": {
+      "context": "http://localhost:3000",
+      "run": "npm run dev"
+    }
+  }
+}
+```
+
 
 ### 'context' and 'apiLocation' properties should be URLs not file paths
 
