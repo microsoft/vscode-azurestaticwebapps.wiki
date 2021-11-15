@@ -37,6 +37,9 @@ Once you have installed the required prerequisites, and have a static web app pr
 3. Select the app you want to debug.
 4. Click the green "Start debugging" button.
 
+> Note: If your "Run and Debug" view looks like this, then click the "Show all automatic debug configurations." link.
+<img width="429" alt="Screen Shot 2021-11-15 at 12 12 49 PM" src="https://user-images.githubusercontent.com/12476526/141824899-917f7d7a-7a28-4cfa-a616-d68c30b26c32.png">
+
 ### How does it work?
 
 When you select the "Azure Static Web Apps..." debug item. The Azure Static Web Apps extension for VS Code looks for static web apps apps in your workspace. And then automatically figures out how to run the app you select using the [Azure Static Web Apps CLI](https://github.com/Azure/static-web-apps-cli). If you have an Azure Functions local project in your workspace, we'll automatically start debugging that too.
