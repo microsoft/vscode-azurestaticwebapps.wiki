@@ -56,7 +56,9 @@ Make sure you install dependencies using `npm install` inside the directory wher
 
 ### Using a swa-cli.config.json file
 
-If debugging doesn't work using the dynamic configuration, you can easily provide your own Azure Static Web Apps CLI configuration using a [`swa-cli.config.json`](https://github.com/Azure/static-web-apps-cli#swa-cliconfigjson-file) file.
+[Official SWA CLI Config Documentation](https://azure.github.io/static-web-apps-cli/docs/cli/swa-config)
+
+If debugging doesn't work using the dynamic configuration, you can easily provide your own Azure Static Web Apps CLI configuration using a [`swa-cli.config.json`](https://azure.github.io/static-web-apps-cli/docs/cli/swa-config) file.
 
 Here is an example `swa-cli.config.json` file for debugging a React app with a Functions API:
 
